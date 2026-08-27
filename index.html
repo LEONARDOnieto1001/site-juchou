@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ju Chou | Media Kit UGC Creator</title>
+<meta name="description" content="Ju Chou, criadora de conteúdo (UGC). Media kit e portfólio comercial: conteúdo autêntico sobre finanças pessoais, disciplina e desenvolvimento pessoal.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,500;1,600;1,700&family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ============ SPRITE DE ÍCONES (uso interno via <use>) ============ -->
+<svg style="display:none" aria-hidden="true">
+  <symbol id="i-menu" viewBox="0 0 24 24"><line x1="3" y1="7" x2="21" y2="7"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="17" x2="21" y2="17"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><line x1="5" y1="5" x2="19" y2="19"/><line x1="19" y1="5" x2="5" y2="19"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="currentColor" stroke="none"/><path d="M10 8.5L16 12L10 15.5V8.5Z" fill="#F7EFE8" stroke="none"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="currentColor" stroke="none"/><path d="M7.5 12.5L10.3 15.3L16.5 9" stroke="#F7EFE8" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2.5" y="5" width="19" height="14" rx="1.5"/><path d="M3.5 6.5L12 13L20.5 6.5"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 3.5H9L11 8L8.5 9.7C9.4 11.8 11.2 13.6 13.3 14.5L15 12L19.5 14V18C19.5 19.1 18.6 20 17.5 20C10 19.6 4.4 14 4 6.5C4 5.4 4.5 4 5 3.5Z"/></symbol>
+  <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12H20"/><path d="M14 6L20 12L14 18"/></symbol>
+  <symbol id="i-butterfly" viewBox="0 0 64 64"><path d="M32 14C29 6 18 2 12 8C7 13 9 24 18 28C24 30.5 30 27 32 22C34 27 40 30.5 46 28C55 24 57 13 52 8C46 2 35 6 32 14Z"/><path d="M32 22C29 30 20 34 14 40C9 45 11 54 18 56C25 58 30 50 31 42L32 26" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M32 22C35 30 44 34 50 40C55 45 53 54 46 56C39 58 34 50 33 42L32 26" fill="none" stroke="currentColor" stroke-width="1.4"/><line x1="32" y1="14" x2="32" y2="46" stroke="currentColor" stroke-width="1.6"/></symbol>
+  <symbol id="i-flower" viewBox="0 0 40 40"><circle cx="20" cy="12" r="6"/><circle cx="20" cy="28" r="6"/><circle cx="12" cy="20" r="6"/><circle cx="28" cy="20" r="6"/><circle cx="20" cy="20" r="5" fill="#C9A15C" stroke="none"/></symbol>
+</svg>
+
+<!-- ============ HEADER FIXO ============ -->
+<header class="header" id="siteHeader">
+  <button class="menu-btn" id="navToggle" aria-label="Abrir menu" aria-expanded="false">
+    <svg class="menu-btn__icon"><use href="#i-menu"/></svg>
+  </button>
+</header>
+
+<!-- Overlay de navegação -->
+<nav class="nav-overlay" id="navOverlay" aria-hidden="true">
+  <button class="nav-overlay__close" id="navClose" aria-label="Fechar menu">
+    <svg><use href="#i-close"/></svg>
+  </button>
+  <ul class="nav-overlay__list">
+    <li><a href="#sobre">Sobre</a></li>
+    <li><a href="#portfolio">Portfólio</a></li>
+    <li><a href="#galeria">Galeria</a></li>
+    <li><a href="#servico">Serviço</a></li>
+    <li><a href="#processo">Processo</a></li>
+    <li><a href="#pacotes">Pacotes</a></li>
+    <li><a href="#contato">Contato</a></li>
+  </ul>
+  <a class="nav-overlay__ig" data-ig-handle href="https://www.instagram.com/juchoudaily" target="_blank" rel="noopener">@juchoudaily</a>
+</nav>
+
+<main>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <div class="hero__black reveal">
+      <p class="hero__eyebrow">Media Kit de UGC Creator</p>
+      <h1 class="hero__name">Ju<br>Chou</h1>
+      <p class="hero__role">Criadora de conteúdo<br><span>Finanças pessoais, disciplina e desenvolvimento pessoal</span></p>
+      <p class="hero__email" data-email>[e-mail a definir]</p>
+      <span class="badge badge--ig">
+        <svg><use href="#i-instagram"/></svg>
+        <span data-ig-handle>@juchoudaily</span>
+      </span>
+    </div>
+    <div class="hero__photo reveal">
+      <div class="ph-photo ph-photo--hero">
+        <img src="assets/img/ju-night.png" alt="Ju Chou">
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ME CONHEÇA ============ -->
+  <section class="about" id="sobre">
+    <svg class="deco deco--butterfly deco--about1"><use href="#i-butterfly"/></svg>
+    <div class="about__photo-wrap reveal">
+      <div class="ph-photo ph-photo--oval">
+        <img src="assets/img/ju-gym.png" alt="Ju Chou">
+      </div>
+      <svg class="deco deco--star deco--about-star1"><use href="#i-flower"/></svg>
+      <svg class="deco deco--star deco--about-star2"><use href="#i-flower"/></svg>
+      <svg class="deco deco--star deco--about-star3"><use href="#i-flower"/></svg>
+    </div>
+    <div class="about__text reveal">
+      <p class="section-kicker">Quem sou eu</p>
+      <h2 class="script-title">me conheça</h2>
+      <p>Eu sou a Ju. Meu perfil começou como um <strong>blog pessoal sobre finanças, organização e disciplina</strong>, documentando a minha própria virada de chave aos 23 anos: sair do automático, entender pra onde o dinheiro vai, construir rotina. O primeiro vídeo foi só "eu sou a Ju e esse é o meu primeiro reels". Hoje é um diário em vídeo que outras pessoas na casa dos 20 se veem.</p>
+      <p>Minha diferença como UGC Creator é <strong>falar a língua de quem tá recalculando a rota</strong>, no tom de "se você fosse minha irmã mais nova", sem fórmula pronta de "guru". Ensino o que aprendi, inclusive os três ensinamentos da minha mãe sobre investimentos, sem filtro. Isso é o que faz uma marca de finanças, organização ou desenvolvimento pessoal parecer real na mão de quem assiste.</p>
+      <p>Trabalho com <strong>roteiro, gravação, edição e entrega em formato vertical</strong>, pronto pra rodar como conteúdo próprio da marca ou como anúncio. Do briefing à entrega, o processo é organizado (ver <a href="#processo">como funciona</a>).</p>
+      <div class="stat-inline">
+        <span class="stat-inline__num">4.899</span>
+        <span class="stat-inline__label">seguidores no Instagram<br><em>115 publicações, dado público, @juchoudaily</em></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ DIVISOR PRETO ============ -->
+  <div class="divider" aria-hidden="true">
+    <svg class="deco deco--flower deco--divider"><use href="#i-flower"/></svg>
+  </div>
+
+  <!-- ============ PORTFÓLIO DE CONTEÚDO ============ -->
+  <section class="portfolio" id="portfolio">
+    <p class="section-kicker section-kicker--center">O que eu crio</p>
+    <h2 class="script-title script-title--center">portfólio de conteúdo</h2>
+    <p class="portfolio__intro">Organizado pelos temas que mais aparecem no meu conteúdo. Cada categoria é um estilo de vídeo que posso adaptar pra sua marca.</p>
+
+    <div class="cat-block reveal">
+      <div class="cat-block__head">
+        <h3><em>Finanças</em></h3>
+        <p>Lições sobre dinheiro, direto ao ponto</p>
+      </div>
+      <div class="cat-grid">
+        <div class="cat-thumb"><svg class="cat-thumb__play"><use href="#i-play"/></svg></div>
+        <div class="cat-thumb"><svg class="cat-thumb__play"><use href="#i-play"/></svg></div>
+        <div class="cat-thumb"><svg class="cat-thumb__play"><use href="#i-play"/></svg></div>
+        <div class="cat-thumb"><svg class="cat-thumb__play"><use href="#i-play"/></svg></div>
+      </div>
+      <p class="cat-caption">Ensinamentos sobre investimento e decisões de dinheiro no dia a dia, do jeito que aprendeu com a própria família. Vídeos a atualizar.</p>
+    </div>
+
+    <div class="cat-block reveal">
+      <div class="cat-block__head">
+        <h3><em>Disciplina</em></h3>
+        <p>Mudanças de mentalidade</p>
+      </div>
+      <div class="cat-grid">
+        <div class="cat-thumb"><svg class="cat-thumb__play"><use href="#i-play"/></svg></div>
+        <div class="cat-thumb"><svg class="cat-thumb__play"><use href="#i-play"/></svg></div>
+        <div class="cat-thumb"><svg class="cat-thumb__play"><use href="#i-play"/></svg></div>
+        <div class="cat-thumb"><svg class="cat-thumb__play"><use href="#i-play"/></svg></div>
+      </div>
+      <p class="cat-caption">As mentalidades e hábitos que precisou mudar pra sair do automático e ganhar rotina. Vídeos a atualizar.</p>
+    </div>
+
+    <div class="cat-block reveal">
+      <div class="cat-block__head">
+        <h3><em>Desenvolvimento pessoal</em></h3>
+        <p>"Se você fosse minha irmã mais nova"</p>
+      </div>
+      <div class="cat-grid">
+        <div class="cat-thumb"><svg class="cat-thumb__play"><use href="#i-play"/></svg></div>
+        <div class="cat-thumb"><svg class="cat-thumb__play"><use href="#i-play"/></svg></div>
+        <div class="cat-thumb"><svg class="cat-thumb__play"><use href="#i-play"/></svg></div>
+        <div class="cat-thumb"><svg class="cat-thumb__play"><use href="#i-play"/></svg></div>
+      </div>
+      <p class="cat-caption">Skills e lições de vida em tom de mentoria pra quem tá nos 20s, no formato de diário em vídeo. Vídeos a atualizar.</p>
+    </div>
+  </section>
+
+  <!-- ============ GALERIA DE FOTOS ============ -->
+  <section class="gallery" id="galeria">
+    <svg class="deco deco--flower deco--gallery1"><use href="#i-flower"/></svg>
+    <svg class="deco deco--butterfly deco--gallery2"><use href="#i-butterfly"/></svg>
+    <p class="section-kicker section-kicker--center">Registro visual</p>
+    <h2 class="script-title script-title--center">galeria</h2>
+    <div class="gallery__grid">
+      <div class="ph-photo ph-photo--gsmall"><img src="assets/img/ju-night.png" alt="Ju Chou"></div>
+      <div class="ph-photo ph-photo--gsmall"><img src="assets/img/substack-planilha.png" alt="Post da Ju no Substack sobre organizar planilha de gastos"></div>
+      <div class="ph-photo ph-photo--gsmall"><img src="assets/img/substack-hello.png" alt="Primeiro post da Ju no Substack"></div>
+      <div class="ph-photo ph-photo--gbig"><img src="assets/img/ju-gym.png" alt="Ju Chou"></div>
+    </div>
+    <p class="gallery__caption">Fotos reais e prints do conteúdo que já publiquei, direto do meu Substack.</p>
+  </section>
+
+  <!-- ============ BLOCO INSTITUCIONAL ============ -->
+  <section class="service" id="servico">
+    <div class="service__text reveal">
+      <p class="section-kicker">Como funciona</p>
+      <h2 class="serif-title">Conteúdo UGC feito sob medida pra sua marca</h2>
+      <p>UGC (User Generated Content) é conteúdo com cara de real, gravado como se fosse um vídeo espontâneo de quem usa o produto, não uma peça publicitária tradicional. Eu escrevo, gravo e entrego pronto pra você usar como quiser: no feed da marca, em anúncio, ou nos dois.</p>
+    </div>
+    <ul class="checklist reveal">
+      <li><svg><use href="#i-check"/></svg><span>Roteiro adaptado ao tom da sua marca</span></li>
+      <li><svg><use href="#i-check"/></svg><span>Gravação e edição em formato vertical</span></li>
+      <li><svg><use href="#i-check"/></svg><span>Entrega em prazo combinado no briefing</span></li>
+      <li><svg><use href="#i-check"/></svg><span>Direitos de uso claros, definidos por pacote</span></li>
+      <li><svg><use href="#i-check"/></svg><span>Comunicação direta, sem intermediário</span></li>
+    </ul>
+  </section>
+
+  <!-- ============ PROCESSO ============ -->
+  <section class="process" id="processo">
+    <p class="section-kicker section-kicker--center section-kicker--light">Como trabalhamos</p>
+    <h2 class="script-title script-title--center script-title--light">processo</h2>
+
+    <ol class="timeline">
+      <li class="reveal"><span class="timeline__num">01</span><div><h3>Briefing</h3><p>Você me manda o que a marca precisa: objetivo, tom, referências.</p></div></li>
+      <li class="reveal"><span class="timeline__num">02</span><div><h3>Roteiro</h3><p>Escrevo o roteiro alinhado à sua marca e te envio pra aprovação.</p></div></li>
+      <li class="reveal"><span class="timeline__num">03</span><div><h3>Gravação</h3><p>Gravo o conteúdo em formato vertical, pronto pro feed ou anúncio.</p></div></li>
+      <li class="reveal"><span class="timeline__num">04</span><div><h3>Edição</h3><p>Edito, corto e finalizo, sem trabalho extra do seu lado.</p></div></li>
+      <li class="reveal"><span class="timeline__num">05</span><div><h3>Entrega</h3><p>Você recebe os arquivos finais dentro do prazo combinado.</p></div></li>
+    </ol>
+
+    <div class="bubbles reveal">
+      <div class="bubble bubble--left">Manda o briefing e as referências.</div>
+      <div class="bubble bubble--right">Te devolvo o roteiro pra aprovar.</div>
+      <div class="bubble bubble--left">Gravo, edito e entrego no prazo.</div>
+    </div>
+  </section>
+
+  <!-- ============ TERMOS DE USO ============ -->
+  <section class="terms">
+    <p class="section-kicker">Licenciamento</p>
+    <h2 class="serif-title">Termos de uso do conteúdo</h2>
+    <div class="terms__cols">
+      <div class="reveal">
+        <h3>Uso orgânico</h3>
+        <p>O conteúdo entregue pode ser publicado no feed, stories e Reels da marca, sem impulsionamento pago. É a modalidade base incluída em todos os pacotes.</p>
+      </div>
+      <div class="reveal">
+        <h3>Whitelisting / anúncio</h3>
+        <p>Pra rodar o conteúdo como anúncio pago (Meta Ads, TikTok Ads), o uso é licenciado por período, combinado antes da gravação, dentro do pacote ou como adicional.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PACOTES ============ -->
+  <section class="pricing" id="pacotes">
+    <p class="section-kicker section-kicker--center">Pra fechar com a sua marca</p>
+    <h2 class="script-title script-title--center">pacotes</h2>
+
+    <div class="pricing__grid">
+      <div class="price-card reveal">
+        <h3>Essencial</h3>
+        <p class="price-card__value">[R$ a definir]</p>
+        <ul>
+          <li><svg><use href="#i-check"/></svg>[Nº] vídeos UGC</li>
+          <li><svg><use href="#i-check"/></svg>Roteiro incluso</li>
+          <li><svg><use href="#i-check"/></svg>Uso orgânico</li>
+        </ul>
+      </div>
+
+      <div class="price-card price-card--highlight reveal">
+        <span class="badge badge--gold">Mais escolhido</span>
+        <h3>Completo</h3>
+        <p class="price-card__value">[R$ a definir]</p>
+        <ul>
+          <li><svg><use href="#i-check"/></svg>[Nº] vídeos UGC</li>
+          <li><svg><use href="#i-check"/></svg>Roteiro incluso</li>
+          <li><svg><use href="#i-check"/></svg>Uso orgânico + whitelisting</li>
+          <li><svg><use href="#i-check"/></svg>[Bônus a definir]</li>
+        </ul>
+      </div>
+
+      <div class="price-card reveal">
+        <h3>Recorrência</h3>
+        <p class="price-card__value">[R$ a definir]</p>
+        <ul>
+          <li><svg><use href="#i-check"/></svg>[Nº] vídeos/mês</li>
+          <li><svg><use href="#i-check"/></svg>Roteiro incluso</li>
+          <li><svg><use href="#i-check"/></svg>Uso orgânico + whitelisting</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="addons reveal">
+      <h3>Valores avulsos</h3>
+      <div class="addons__row"><span>Vídeo UGC avulso</span><span>[R$ a definir]</span></div>
+      <div class="addons__row"><span>Extensão de whitelisting</span><span>[R$ a definir]</span></div>
+      <div class="addons__row"><span>Edição adicional</span><span>[R$ a definir]</span></div>
+      <div class="addons__row"><span>Exclusividade de nicho</span><span>[R$ a definir]</span></div>
+    </div>
+  </section>
+
+  <!-- ============ METODOLOGIA ============ -->
+  <section class="method">
+    <p class="section-kicker">Como eu penso o conteúdo</p>
+    <h2 class="serif-title">metodologia</h2>
+    <div class="method__grid">
+      <div class="method__item reveal">
+        <span class="method__num">01</span>
+        <h3>Gancho nos 3 segundos</h3>
+        <p>Todo roteiro começa por uma frase ou cena que segura quem assiste antes de falar da marca.</p>
+      </div>
+      <div class="method__item reveal">
+        <span class="method__num">02</span>
+        <h3>Voz em primeira pessoa</h3>
+        <p>O conteúdo é narrado como experiência real, não como anúncio lido.</p>
+      </div>
+      <div class="method__item reveal">
+        <span class="method__num">03</span>
+        <h3>Tom adaptado à marca</h3>
+        <p>A linguagem muda pro universo de cada marca, mantendo a naturalidade.</p>
+      </div>
+      <div class="method__item reveal">
+        <span class="method__num">04</span>
+        <h3>CTA sem fricção</h3>
+        <p>Chamada final direta, coerente com o resto do vídeo, sem quebrar o clima.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FECHAMENTO ============ -->
+  <section class="closing" id="contato">
+    <div class="ph-photo ph-photo--closing reveal">
+      <img src="assets/img/ju-night.png" alt="Ju Chou">
+    </div>
+    <div class="closing__content reveal">
+      <p class="section-kicker section-kicker--light">Bora fechar?</p>
+      <h2 class="script-title script-title--light">vamos trabalhar juntos</h2>
+      <ul class="contact-list">
+        <li><svg><use href="#i-mail"/></svg><span data-email>[e-mail a definir]</span></li>
+        <li><svg><use href="#i-phone"/></svg><span data-phone>[WhatsApp a definir]</span></li>
+      </ul>
+      <a class="cta-btn" data-email-link href="#">Fale comigo</a>
+      <div class="social-card">
+        <p>Me segue e vê o conteúdo de perto</p>
+        <a data-ig-handle href="https://www.instagram.com/juchoudaily" target="_blank" rel="noopener">
+          <svg><use href="#i-instagram"/></svg>@juchoudaily
+        </a>
+        <a class="social-card__yt" href="https://youtu.be/RJFK4aa4T9E" target="_blank" rel="noopener">
+          <svg><use href="#i-play"/></svg>Assista no YouTube
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <p class="footer__name">Ju Chou</p>
+  <ul class="footer__links">
+    <li><a href="#sobre">Sobre</a></li>
+    <li><a href="#portfolio">Portfólio</a></li>
+    <li><a href="#pacotes">Pacotes</a></li>
+    <li><a href="#contato">Contato</a></li>
+  </ul>
+  <p class="footer__credit">Site por D.SYSTEMS</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
